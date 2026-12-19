@@ -1,4 +1,4 @@
-# ClassInstanceGenerator
+# Instance Generator
 A very simple application, made for devs, that generates instances (in code or JSON) from the input values of their class
 Its most basic version relies only on vanilla JavaScript for logic and HTML + CSS
 
