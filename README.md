@@ -15,14 +15,13 @@ InstanceGenerator/
 ├── styles.css
 └── script.js
 
-    .index.html	Interface and form structure
-    .styles.css	Design, layout and responsivity
-    .script.js	All the application logic
+.index.html	Interface and form structure
+.styles.css	Design, layout and responsivity
+.script.js	All the application logic
 
 ##Features
 Import code files | Yes, only .java and .python for a first implementation
 Paste code |	Yes
-Criar formulário manual	Sim
 Identify attributes |	Yes, through parsing
 Generate random values |	Yes
 Generate nested objects | Yes, but pherhaps in a later version
@@ -32,8 +31,8 @@ Download files | Yes
 Consult external API | Yes, if it supports CORS
 Offline version |	Yes, with a more limited local database
 
-    Also:
-    No AI involved in the generation process - the selection and combination of values follows rules, categories, dicionaries and controlled randomness.
+Also:
+No AI involved in the generation process - the selection and combination of values follows rules, categories, dicionaries and controlled randomness.
 
-    Feel free to use my instance generator
-      And, as always, happy coding!!!
+Feel free to use my instance generator
+And, as always, happy coding!!!
