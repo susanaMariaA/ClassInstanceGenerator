@@ -6,28 +6,107 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Instance Generator</title>
   <link href="styles.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body>
   <main class="app">
-    
+    <!--  Cabeçalho -->
     <header class="topbar" aria-label="application header">
       <a class="brand-title">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 36" width="480" height="360">
-          <rect width="48" height="36" fill="#6048C8" />
-          <g fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M25 7 H10 V29 H25" />
-            <path d="M10 18 H25" />
-          </g>
-          <rect x="33" y="13" width="9" height="9" rx="0.7" fill="#FFFFFF" />
-        </svg>
+        <img class="cgi-icon"
+          src="https://res.cloudinary.com/lw59givx/image/upload/v1797703417/212d54a6-7260-4ff1-b51f-16e0f39e17ff.png"
+          alt="instance generator icon">
       </a>
     </header>
 
     <div class="workspace">
-
+      <section class="setup-panel" aria-labelledby="setup-title">
+        <div class="section-heading">
+          <div class="upload-icon" aria-hidden="true">
+            <!--  falta um ícone -->
+          </div>
+          <div>
+            <h1 id="setup-title">Create your instances</h1>
+            <p class="muted">Start with a class file or define your own fields.</p>
+          </div>
+        </div>
+        <!--  Upload -->
+        <label class="upload-control">
+          <input type="file" accept=".java, .py">
+          <span class="upload-button">Choose a file</span>
+          <span class="file-hint">.java or .py</span>
+        </label>
+        <!-- Selecionar linguagem -->
+        <fieldset class="language-choice">
+          <legend class="sr-only">Source language</legend>
+          <label class="radio-option">
+            <input type="radio" name="language" value="Java">
+            <span>Java</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="language" value="Python">
+            <span>Python</span>
+          </label>
+        </fieldset>
+        <!-- Preenchimento da classe -->
+        <div class="fields-heading">
+          <label class="sr-only" for="class-name">Class name</label>
+          <input id="class-name" class="class-name" type="text" placeholder="Class name*">
+        </div>
+        <div class="attributes" aria-label="Class attributes">
+          <div class="attribute-row">
+            <label class="sr-only" for="type">Attribute 1 type</label>
+            <select class="type">
+              <option value="" selected disabled>Type</option>
+              <option>String</option>
+              <option>Integer</option>
+              <option>Number</option>
+              <option>Boolean</option>
+              <option>Date</option>
+              <option>Enum</option>
+              <option>Object</option>
+              <option>Array</option>
+            </select>
+            <label class="sr-only" for="attribute-name">insert attribute name</label>
+            <input clas="sr-only" for="attribute-name" type="text" placeholder="Attribute name *">
+          </div>
+          <!-- adicionar/remover "attribute row"'s aqui -->
+        </div>
+        <button class="add-attribute" type="button">
+          <span>Add attirbute</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="generation-options">
+          <label class="check-option">
+            <input type="checkbox">
+            <span>Generate nested objects and arrays</span>
+          </label>
+          <label class="check-option">
+            <input type="checkbox">
+            <span>Avoid duplicate instances</span>
+          </label>
+          <label class="check-option">
+            <input type="checkbox">
+            <span>Batch generate</span>
+          </label>
+          <p class="option-hint">Generate an array of instances</p>
+        </div>
+        <!-- Em caso de selecionar última opção: -->
+        <div class="batch-control">
+          <div class="range-labels">
+            <span>1</span><span>100</span>
+          </div>
+          <label for="batch-count">Number of instances</label>
+          <input id="batch-count" type="range" min="1" max="100" value="10">
+          <output for="batch-count">10 instances</output>
+        </div>
+      </section>
+      <!-- OUTPUT -->
+       
     </div>
 
 
   </main>
+  <script src="script.js"></script>
 </body>
