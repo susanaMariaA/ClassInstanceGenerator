@@ -9,11 +9,11 @@ Said project consists of a single page application that parses input and generat
 All the user has to do is fill in the necessary attributes, selecting the type of data and the name of the attributes (ex. type:string; name:'title') required.
 
 ##File structure
-InstanceGenerator/
-│
-├── index.html
-├── styles.css
-└── script.js
+                InstanceGenerator/
+                │
+                ├── index.html
+                ├── styles.css
+                └── script.js
 
 .index.html	Interface and form structure
 .styles.css	Design, layout and responsivity
