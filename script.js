@@ -1,5 +1,9 @@
-//INIT
+//PARAMS
+Init();
+const className = document.getElementById("class-name").value;
+const uploadedFile = document.querySelector(".upload-control > input:nth-child(1)").value;
 
+//INIT
 function Init() {
 
     //BATCH COUNT DISPLAY
@@ -13,7 +17,10 @@ function Init() {
 
 }
 
-Init();
+//RETRIEVE FILE DATA
+class Uploaded{
+
+}
 
 //PARSE CLASS
 class ClassParser {
@@ -43,6 +50,7 @@ class JsonExporter {
 }
 
 //INTERFACE
+
 function addAttribute() {
 
 }
@@ -52,7 +60,12 @@ function handleFileUpload() {
 }
 
 function generateInstances() {
-
+/*let word = */
+    //FETCH API DATA FOR WORDS
+fetch(`https://api.opendictionaryapi.com/entries/en/${word}`)
+  .then(response => response.json())
+  .then(data => console.log(data))
+  .catch(error => console.error(error));
 }
 
 function displayResults() {
