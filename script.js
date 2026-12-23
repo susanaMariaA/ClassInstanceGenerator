@@ -1,8 +1,9 @@
 //PARAMS
 Init();
+retrieveFileData();
+
 const className = document.getElementById("class-name").value;
 const uploadedFile = document.querySelector(".upload-control > input:nth-child(1)").value;
-
 //INIT
 function Init() {
 
@@ -17,9 +18,30 @@ function Init() {
 
 }
 
-//RETRIEVE FILE DATA
-class Uploaded{
+function retrieveFileData() {
+    try {
+        fetch('https://randomapi.dev/api/words?type=noun&minLength=3&count=5&format=json', {
+            method: "GET",
+            headers: {
+                "Content-Type": "application/json",
+                "Accept": "application/json"
+            }
+        })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP ERROR:${response.status}`);
+                }
+                return response.json();
+            })
+            .then(json => console.log(json));
+    } catch (err) {
+        console.error(`Fetch problem: ${err.message}`)
+    };
+}
 
+//RETRIEVE FILE DATA
+class Uploaded {
+    /*must test JSON*/
 }
 
 //PARSE CLASS
@@ -60,12 +82,12 @@ function handleFileUpload() {
 }
 
 function generateInstances() {
-/*let word = */
+    /*let word = */
     //FETCH API DATA FOR WORDS
-fetch(`https://api.opendictionaryapi.com/entries/en/${word}`)
-  .then(response => response.json())
-  .then(data => console.log(data))
-  .catch(error => console.error(error));
+    fetch(`https://api.opendictionaryapi.com/entries/en/${word}`)
+        .then(response => response.json())
+        .then(data => console.log(data))
+        .catch(error => console.error(error));
 }
 
 function displayResults() {
