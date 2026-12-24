@@ -1,0 +1,24 @@
+{
+  "ClassName":{
+    "long":"id",
+    "enum":"status",
+    "bigDecimal":"total_amount",
+    "array":[
+      {
+        "bigDecimal":"amount",
+        "long":"iban",
+        "long":"bic",
+        "string":"name"
+      },
+      {
+        "bigDecimal":"amount",
+        "long":"iban",
+        "long":"bic",
+        "string":"name"
+      }
+    ]
+  }
+}
+
+
+

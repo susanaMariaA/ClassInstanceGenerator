@@ -1,0 +1,24 @@
+{
+  "ClassName": {
+    "int": "id",
+    "str": "status",
+    "Decimal": "total_amount",
+    "list": [
+      {
+        "Decimal": "amount",
+        "str": "iban",
+        "str": "bic",
+        "str": "name"
+      },
+      {
+        "Decimal": "amount",
+        "str": "iban",
+        "str": "bic",
+        "str": "name"
+      }
+    ]
+  }
+}
+
+
+

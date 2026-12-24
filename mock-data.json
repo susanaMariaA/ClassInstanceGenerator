@@ -1,0 +1,19 @@
+{
+    "ClassName": {
+        "attributes": [
+            { "type": "int", "name": "id" },
+            { "type": "str", "name": "status" },
+            { "type": "Decimal", "name": "total_amount" },
+            {
+                "type": "list",
+                "name": "items",
+                "items": [
+                    { "type": "Decimal", "name": "amount" },
+                    { "type": "str", "name": "iban" },
+                    { "type": "str", "name": "bic" },
+                    { "type": "str", "name": "name" }
+                ]
+            }
+        ]
+    }
+}
