@@ -34,7 +34,7 @@
         </div>
         <!--  Upload -->
         <label class="upload-control">
-          <input type="file" accept=".java, .py">
+          <input type="file" accept=".java, .py" onchange="retrieveFileData()">
           <span class="upload-button">Choose a file</span>
           <span class="file-hint">.java or .py</span>
         </label>
@@ -60,14 +60,14 @@
             <label class="sr-only" for="type">Attribute 1 type</label>
             <select class="type">
               <option value="" selected disabled>Type</option>
-              <option>String</option>
+             <!-- <option>String</option>
               <option>Integer</option>
               <option>Number</option>
               <option>Boolean</option>
               <option>Date</option>
               <option>Enum</option>
               <option>Object</option>
-              <option>Array</option>
+              <option>Array</option> -->
             </select>
             <label class="sr-only" for="attribute-name">insert attribute name</label>
             <input clas="sr-only" for="attribute-name" type="text" placeholder="Attribute name *">
